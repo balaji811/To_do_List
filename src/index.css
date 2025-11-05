@@ -1,0 +1,51 @@
+body{
+    background-color: black;
+    color: white;
+}
+
+.main{
+    text-align: center;
+    border: 1px solid wheat;
+    border-radius: 10px;
+    width: 600px;
+    padding: 40px;
+    margin: 100px 0px 0px 450px;
+
+ 
+}
+.listmain{
+    font-size: 1.5rem;
+}
+
+.box{
+    height: 50px;
+    width: 300px;
+    margin: 10px;
+}
+
+.button{
+    height: 50px;
+    width: 60px;
+}
+
+
+.item{
+    width: auto;
+    margin: 0px 0px 0px ;
+    padding: 6px;
+   
+  
+}
+
+.listitem{
+    list-style: none;
+    border: 1px solid seashell;
+     background-color: aqua;
+    color: black;
+     border-radius: 10px;
+     font-size: 2rem;
+}
+ 
+.special{
+    padding: 0px 0px 0px 40px;
+}
